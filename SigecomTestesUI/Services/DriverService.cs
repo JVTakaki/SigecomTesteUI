@@ -81,8 +81,30 @@ namespace SigecomTestesUI.Services
             _driver.SwitchTo().Window(allWindowHandles[0]);
         }
 
+        public bool VerificarSeAbriuJanelaComTituloIniciadoPor(string inicioDoTitulo)
+        {
+            var espera = new WebDriverWait(_driver, TimeSpan.FromSeconds(30));
+            espera.IgnoreExceptionTypes(typeof(WebDriverException));
+
+            try
+            {
+                return espera.Until(driver =>
+                {
+                    driver.SwitchTo().Window(driver.WindowHandles[0]);
+                    return driver.Title.StartsWith(inicioDoTitulo);
+                });
+            }
+            catch (WebDriverTimeoutException)
+            {
+                return false;
+            }
+        }
+
         public void DigitarNoCampoId(string idElemento, string texto) => 
             _driver.FindElementByAccessibilityId(idElemento).SendKeys(texto);         
+
+        public void SubstituirTextoDoCampoId(string idElemento, string texto) =>
+            _driver.FindElementByAccessibilityId(idElemento).SendKeys(Keys.Control + "a" + Keys.Control + texto);
 
         public void DigitarNoCampoName(string nomeElemento, string texto) => 
             _driver.FindElementByName(nomeElemento).SendKeys(texto);

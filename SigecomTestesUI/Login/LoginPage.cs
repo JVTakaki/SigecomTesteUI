@@ -31,7 +31,7 @@ namespace SigecomTestesUI.Login
             PreencherLogin();
             EsperarAcaoEmSegundos(3);
             DriverService.TrocarJanelaLogin();
-            return ValidarAberturaDeTela(LoginPageModel.ElementoTelaPrincipal);
+            return DriverService.VerificarSeAbriuJanelaComTituloIniciadoPor(LoginPageModel.InicioDoTituloDaTelaPrincipal);
         }
     }
 }

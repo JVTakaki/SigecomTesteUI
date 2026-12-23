@@ -26,6 +26,7 @@ namespace SigecomTestesUI.Sigecom.Vendas.PDV.Injection
                 containerBuilder.RegisterType<AlterarTabelaDePrecoDoPdvPage>();
                 containerBuilder.RegisterType<DarDescontoNoPdvPage>();
                 containerBuilder.RegisterType<VoltarNoPdvComEscPage>();
+                containerBuilder.RegisterType<ConferirRodapeDoPagamentoNoPdvPage>();
                 containerBuilder.RegisterType<LancarFormaDePagamentoPageFactory>().As<ILancarFormaDePagamentoPageFactory>();
                 containerBuilder.RegisterType<RemoverItemDoPdvTeste>();
                 containerBuilder.RegisterType<LancarItemNoPdvTeste>();
@@ -37,6 +38,7 @@ namespace SigecomTestesUI.Sigecom.Vendas.PDV.Injection
                 containerBuilder.RegisterType<AlterarTabelaDePrecoDoPdvTeste>();
                 containerBuilder.RegisterType<DarDescontoNoPdvTeste>();
                 containerBuilder.RegisterType<VoltarNoPdvComEscTeste>();
+                containerBuilder.RegisterType<ConferirRodapeDoPagamentoNoPdvTeste>();
             }
             catch (Exception exception)
             {

@@ -13,6 +13,7 @@
         public static string ElementoTotalPagamento => "txtTotalPago";
         public static string ElementoNameConfirmarPdv => ", Confirmar";
         public static string BotaoDeFecharPerguntaDeImpressaoPdv => "btnNao";
+        public static string ElementoTelaDePergunta => "PerguntaMensagemView";
         public static string BotaoDoNao => ", Não (ESC)";
         public static string AtalhoDoPdv => ", Atalhos/Opções - F1";
         public static string AtalhoDeSairDoPdv => ", [ ESC ] - Sair";
@@ -23,5 +24,10 @@
         public static string ElementoDoDesconto => "txtDescontoOuAcrescimo";
         public static string ElementoNameDoConfirmar => ", Confirmar (ENTER)";
         public static string ElementoTotalParaPagar => "lblTotalPagar";
+        public static string ElementoValorRecebido => "lblValorRecebido";
+        public static string ElementoTituloDoFaltando => "lblFaltandoOuTrocoTexto";
+        public static string ElementoValorFaltando => "lblFaltandoOuTroco";
+        public static string ElementoTituloDoTroco => "tituloDoTrocoLabelControl";
+        public static string ElementoValorDoTroco => "valorDoTrocoLabelControl";
     }
 }
